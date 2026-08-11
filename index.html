@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Fundamental - Tipe Data</title>
+</head>
+<body>
+<script></script>
+    <h1>JavaScript Fundamental</h1>
+    <h2>Tipe Data</h2>
+
+    <h3>1. String</h3>
+    <p>
+        String adalah tipe data yang digunakan untuk menyimpan teks.
+        String dapat ditulis menggunakan tanda kutip satu, tanda kutip dua,
+        atau backtick.
+    </p>
+
+    <pre>
+let nama = "Fikri";
+let kelas = 'XI PPLG';
+
+console.log(nama);
+console.log(kelas);
+    </pre>
+
+
+    <h3>2. Number</h3>
+    <p>
+        Number adalah tipe data yang digunakan untuk menyimpan angka,
+        baik bilangan bulat maupun desimal.
+    </p>
+
+    <pre>
+let umur = 16;
+let tinggi = 172.5;
+
+console.log(umur);
+console.log(tinggi);
+    </pre>
+
+
+    <h3>3. Boolean</h3>
+    <p>
+        Boolean hanya memiliki dua nilai, yaitu true (benar) dan
+        false (salah). Biasanya digunakan untuk mengecek suatu kondisi.
+    </p>
+
+    <pre>
+let sudahLogin = true;
+let hujan = false;
+
+console.log(sudahLogin);
+console.log(hujan);
+    </pre>
+
+
+    <h3>4. Null</h3>
+    <p>
+        Null menunjukkan bahwa sebuah variabel sengaja tidak memiliki nilai.
+    </p>
+
+    <pre>
+let dataUser = null;
+
+console.log(dataUser);
+    </pre>
+
+
+    <h3>5. Undefined</h3>
+    <p>
+        Undefined berarti sebuah variabel belum memiliki nilai.
+    </p>
+
+    <pre>
+let nama;
+
+console.log(nama);
+    </pre>
+
+
+    <h3>6. Symbol</h3>
+    <p>
+        Symbol digunakan untuk membuat nilai yang unik. 
+        Meskipun memiliki deskripsi yang sama, setiap Symbol tetap berbeda.
+    </p>
+
+    <pre>
+let id1 = Symbol("id");
+let id2 = Symbol("id");
+
+console.log(id1 === id2); // false
+    </pre>
+
+
+    <h3>7. BigInt</h3>
+    <p>
+        BigInt digunakan untuk menyimpan bilangan bulat yang sangat besar,
+        melebihi batas aman tipe Number.
+    </p>
+
+    <pre>
+let angkaBesar = 12345678901234567890n;
+
+console.log(angkaBesar);
+    </pre>
+
+</body>
+</html>
